@@ -9,7 +9,7 @@ from onlinesimru import GetUser
 # Example
 
 ```python
-from onlinesimru import GetFree, GetRent, GetProxy, GetForward, GetUser, GetNumbers
+from onlinesimru import GetUser
 import asyncio
 
 async def main():
