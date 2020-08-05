@@ -1,4 +1,4 @@
-[[<< go back](https://github.com/s00d/onlinesim-js-api/wiki)]
+[[<< go back](https://github.com/s00d/onlinesim-python-api/wiki)]
 
 # Diagram
 
