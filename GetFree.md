@@ -14,20 +14,20 @@ from onlinesimru import GetUser
 
 ```python
 from onlinesimru import GetFree
-import asyncio
 
-async def main():
+
+def main():
     client = GetFree('YOUR_TOKEN')
-    countries = await client.countries()
+    countries = client.countries()
     print(countries)
 
-    numbers = await client.numbers(countries[0]['country'])
+    numbers = client.numbers(countries[0]['country'])
     print(numbers)
 
-    messages = await client.messages(numbers[0]['number'])
+    messages = client.messages(numbers[0]['number'])
     print(messages)
 
-asyncio.get_event_loop().run_until_complete(main())
+main()
 ```
 
 ## countries [[docs ru](https://onlinesim.ru/docs/api/ru#getfreecountrylist)] [[docs en](https://onlinesim.ru/docs/api/en#getfreecountrylist)]

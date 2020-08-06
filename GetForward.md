@@ -12,29 +12,29 @@ from onlinesimru import GetForward
 
 ```python
 from onlinesimru import GetForward
-import asyncio
 
-async def main():
+
+def main():
     client = GetForward('YOUR_TOKEN')
-    get = await client.get()
+    get = client.get()
     print(get)
 
-    state = await client.state()
+    state = client.state()
     print(state)
     # or
-    state = await client.stateOne(tzid)
+    state = client.stateOne(tzid)
     print(state)
     ...
-    forwardingList = await client.forwardingList(tzid)
+    forwardingList = client.forwardingList(tzid)
     print(forwardingList)
     ...
-    callList = await client.callList(tzid)
+    callList = client.callList(tzid)
     print(callList)
     ...
-    close = await client.close(tzid)
+    close = client.close(tzid)
     print(close)
 
-asyncio.get_event_loop().run_until_complete(main())
+main()
 ```
 
 

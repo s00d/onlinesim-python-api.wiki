@@ -12,12 +12,12 @@ from onlinesimru import GetUser
 from onlinesimru import GetUser
 import asyncio
 
-async def main():
+def main():
     client = GetUser('YOUR_TOKEN')
-    balance = await client.balance()
+    balance = client.balance()
     print(balance)
 
-asyncio.get_event_loop().run_until_complete(main())
+main()
 ```
 
 ## balance  [[docs ru](https://onlinesim.ru/docs/api/ru#getbalance)] [[docs en](https://onlinesim.ru/docs/api/en#getbalance)]

@@ -12,30 +12,30 @@ from onlinesimru import GetNumbers
 
 ```python
 from onlinesimru import GetNumbers
-import asyncio
 
-async def main():
+
+def main():
     client = GetNumbers('YOUR_TOKEN')
-    tariffs = await client.tariffs()
+    tariffs = client.tariffs()
     print(tariffs)
 
-    get = await client.get('3223')
+    get = client.get('3223')
     print(get)
 
-    state = await client.state()
+    state = client.state()
     print(state)
     # or
-    state = await client.stateOne(tzid)
+    state = client.stateOne(tzid)
     print(state)
 
     # next message
-    state = await client.next(tzid)
+    state = client.next(tzid)
     ...
-    state = await client.state(tzid)
+    state = client.state(tzid)
 
-    state = await client.close(tzid)
+    state = client.close(tzid)
 
-asyncio.get_event_loop().run_until_complete(main())
+main()
 ```
 
 ## get [[docs ru](https://onlinesim.ru/docs/api/ru#getnum)] [[docs en](https://onlinesim.ru/docs/api/en#getnum)]

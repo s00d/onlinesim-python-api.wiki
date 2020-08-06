@@ -12,26 +12,26 @@ from onlinesimru import GetRent
 
 ```python
 from onlinesimru import GetRent
-import asyncio
 
-async def main():
+
+def main():
     client = GetRent('YOUR_TOKEN')
-    tariffs = await client.tariffs()
+    tariffs = client.tariffs()
     print(tariffs)
 
-    get = await client.get()
+    get = client.get()
     print(get)
 
-    state = await client.state()
+    state = client.state()
     print(state)
     # or 
-    state = await client.stateOne(tzid)
+    state = client.stateOne(tzid)
     print(state)
     ...
     close = await client.close(tzid)
     close(state)
 
-asyncio.get_event_loop().run_until_complete(main())
+main()
 ```
 
 ## get [[docs ru](https://onlinesim.ru/docs/api/ru#getrentnum)] [[docs en](https://onlinesim.ru/docs/api/en#getrentnum)]

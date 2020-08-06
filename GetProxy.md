@@ -12,20 +12,20 @@ from onlinesimru import GetProxy
 
 ```python
 from onlinesimru import GetProxy
-import asyncio
 
-async def main():
+
+def main():
     client = GetProxy('YOUR_TOKEN')
-    get = await client.get()
+    get = client.get()
     print(get)
 
-    state = await client.state()
+    state = client.state()
     print(state)
     # or 
-    state = await client.stateOne(tzid)
+    state = client.stateOne(tzid)
     print(state)
 
-asyncio.get_event_loop().run_until_complete(main())
+main()
 ```
 
 
