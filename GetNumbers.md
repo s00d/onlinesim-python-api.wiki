@@ -2,7 +2,7 @@
 
 # Diagram
 
-![Diagram](https://raw.githubusercontent.com/s00d/onlinesim-api/master/Diagrams/GetNumber.png "Workflow Diagram")
+![Diagram](https://raw.githubusercontent.com/s00d/onlinesim-php-api/master/Diagrams/GetNumber.png "Workflow Diagram")
 
 ```python
 from onlinesimru import Driver
