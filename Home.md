@@ -1,9 +1,10 @@
 # Onlinesim Python API
 
-
 Wrapper for automatic reception of SMS-messages by onlinesim.ru
 
-[![N|Solid](https://img.shields.io/pypi/pyversions/onlinesimru.svg)](https://pypi.python.org/pypi/onlinesimru)
+## Where apikey?
+
+You need to create an account [HERE](https://onlinesim.ru/auth/register) and go to profile to get [APIKEY](https://onlinesim.ru/v2/pages/profile)
 
 ### Installation
 You can install or upgrade package with:
