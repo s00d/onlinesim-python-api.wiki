@@ -5,33 +5,34 @@
 ![Diagram](https://raw.githubusercontent.com/s00d/onlinesim-api/master/Diagrams/GetForward.png "Workflow Diagram")
 
 ```python
-from onlinesimru import GetForward
+from onlinesimru import Driver
+driver = Driver('YOUR_TOKEN').forward()
 ```
 
 # Example
 
 ```python
-from onlinesimru import GetForward
+from onlinesimru import Driver
 
 
 def main():
-    client = GetForward('YOUR_TOKEN')
-    get = client.get()
+    driver = Driver('YOUR_TOKEN').forward()
+    get = driver.get()
     print(get)
 
-    state = client.state()
+    state = driver.state()
     print(state)
     # or
-    state = client.stateOne(tzid)
+    state = driver.stateOne(tzid)
     print(state)
     ...
-    forwardingList = client.forwardingList(tzid)
+    forwardingList = driver.forwardingList(tzid)
     print(forwardingList)
     ...
-    callList = client.callList(tzid)
+    callList = driver.callList(tzid)
     print(callList)
     ...
-    close = client.close(tzid)
+    close = driver.close(tzid)
     print(close)
 
 main()
