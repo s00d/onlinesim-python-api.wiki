@@ -3,18 +3,18 @@
 # Methods
 
 ```python
-from onlinesimru import GetUser
+from onlinesimru import Driver
+driver = Driver('YOUR_TOKEN').user()
 ```
 
 # Example
 
 ```python
-from onlinesimru import GetUser
-import asyncio
+from onlinesimru import Driver
 
 def main():
-    client = GetUser('YOUR_TOKEN')
-    balance = client.balance()
+    driver = Driver('YOUR_TOKEN').user()
+    balance = driver.balance()
     print(balance)
 
 main()
