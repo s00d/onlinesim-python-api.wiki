@@ -5,35 +5,36 @@
 ![Diagram](https://raw.githubusercontent.com/s00d/onlinesim-api/master/Diagrams/GetNumber.png "Workflow Diagram")
 
 ```python
-from onlinesimru import GetNumbers
+from onlinesimru import Driver
+driver = Driver('YOUR_TOKEN').numbers()
 ```
 
 # Example
 
 ```python
-from onlinesimru import GetNumbers
+from onlinesimru import Driver
 
 
 def main():
-    client = GetNumbers('YOUR_TOKEN')
-    tariffs = client.tariffs()
+    driver = Driver('YOUR_TOKEN').numbers()
+    tariffs = driver.tariffs()
     print(tariffs)
 
-    get = client.get('3223')
+    get = driver.get('3223')
     print(get)
 
-    state = client.state()
+    state = driver.state()
     print(state)
     # or
-    state = client.stateOne(tzid)
+    state = driver.stateOne(tzid)
     print(state)
 
     # next message
-    state = client.next(tzid)
+    state = driver.next(tzid)
     ...
-    state = client.state(tzid)
+    state = driver.state(tzid)
 
-    state = client.close(tzid)
+    state = driver.close(tzid)
 
 main()
 ```
