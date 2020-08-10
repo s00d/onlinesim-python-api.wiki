@@ -5,30 +5,31 @@
 ![Diagram](https://raw.githubusercontent.com/s00d/onlinesim-api/master/Diagrams/GetRent.png "Workflow Diagram")
 
 ```python
-from onlinesimru import GetRent
+from onlinesimru import Driver
+driver = Driver('YOUR_TOKEN').rent()
 ```
 
 # Example
 
 ```python
-from onlinesimru import GetRent
+from onlinesimru import Driver
 
 
 def main():
-    client = GetRent('YOUR_TOKEN')
-    tariffs = client.tariffs()
+    driver = Driver('YOUR_TOKEN').rent()
+    tariffs = driver.tariffs()
     print(tariffs)
 
-    get = client.get()
+    get = driver.get()
     print(get)
 
-    state = client.state()
+    state = driver.state()
     print(state)
     # or 
-    state = client.stateOne(tzid)
+    state = driver.stateOne(tzid)
     print(state)
     ...
-    close = await client.close(tzid)
+    close = driver.close(tzid)
     close(state)
 
 main()
