@@ -23,7 +23,7 @@ $ pip install git+https://github.com/s00d/onlinesim-python-api
 ```
 ### Example
 ```python
-from onlinesimru import GetFree, GetRent, GetProxy, GetForward, GetUser, GetNumbers
+from onlinesimru import GetFree, GetRent, GetProxy, GetUser, GetNumbers
 
 
 def main():
@@ -36,7 +36,7 @@ main() # asyncio.run(main()) для python 3.7+
 
 ### Example2
 ```python
-from onlinesimru import GetFree, GetRent, GetProxy, GetForward, GetUser, GetNumbers
+from onlinesimru import GetFree, GetRent, GetProxy, GetUser, GetNumbers
 
 
 def main():
@@ -68,8 +68,6 @@ https://github.com/s00d/onlinesim-python-api/issues
 
 [GetRent API](https://github.com/s00d/onlinesim-python-api/wiki/GetRent) 
 
-[GetProxy API](https://github.com/s00d/onlinesim-python-api/wiki/GetProxy) 
-
-[GetForward API](https://github.com/s00d/onlinesim-python-api/wiki/GetForward) 
+[GetProxy API](https://github.com/s00d/onlinesim-python-api/wiki/GetProxy)  
 
 [GetFree API](https://github.com/s00d/onlinesim-python-api/wiki/GetFree) 
