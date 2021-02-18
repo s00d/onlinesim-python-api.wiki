@@ -6,9 +6,7 @@
 
 [GetNumbers API](https://github.com/s00d/onlinesim-python-api/wiki/GetNumbers) 
 
-[GetRent API](https://github.com/s00d/onlinesim-python-api/wiki/GetRent) 
-
-[GetProxy API](https://github.com/s00d/onlinesim-python-api/wiki/GetProxy) 
+[GetRent API](https://github.com/s00d/onlinesim-python-api/wiki/GetRent)
 
 [GetForward API](https://github.com/s00d/onlinesim-python-api/wiki/GetForward) 
 
