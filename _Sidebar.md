@@ -8,7 +8,7 @@
 
 [GetRent API](https://github.com/s00d/onlinesim-python-api/wiki/GetRent)
 
-[GetForward API](https://github.com/s00d/onlinesim-python-api/wiki/GetForward) 
+[GetProxy API](https://github.com/s00d/onlinesim-python-api/wiki/GetProxy)
 
 [GetFree API](https://github.com/s00d/onlinesim-python-api/wiki/GetFree) 
 
