@@ -30,7 +30,7 @@ main()
 ```
 
 
-## get [[docs ru](https://onlinesim.ru/docs/api/ru#getproxy)] [[docs en](https://onlinesim.ru/docs/api/en#getproxy)]
+## get [[docs ru](https://onlinesim.ru/docs/api/ru/proxy/getProxy)] [[docs en](https://onlinesim.ru/docs/api/en/proxy/getProxy)]
 
 Get new proxy
 
@@ -48,7 +48,7 @@ Get new proxy
 
 ***
 
-## state [[docs ru](https://onlinesim.ru/docs/api/ru#getstate35)] [[docs en](https://onlinesim.ru/docs/api/en#getstate35)]
+## state [[docs ru](https://onlinesim.ru/docs/api/ru/proxy/getState)] [[docs en](https://onlinesim.ru/docs/api/en/proxy/getState)]
 
 Get proxy list
 
@@ -58,7 +58,7 @@ Get proxy list
 
 ***
 
-## stateOne [[docs ru](https://onlinesim.ru/docs/api/ru#getstate35)] [[docs en](https://onlinesim.ru/docs/api/en#getstate35)]
+## stateOne [[docs ru](https://onlinesim.ru/docs/api/ru/proxy/getState)] [[docs en](https://onlinesim.ru/docs/api/en/proxy/getState)]
 
 Get selected proxy
 
@@ -68,7 +68,7 @@ Get selected proxy
 
 ***
 
-## changeIp [[docs ru](https://onlinesim.ru/docs/api/ru#changeip)] [[docs en](https://onlinesim.ru/docs/api/en#changeip)]
+## changeIp [[docs ru](https://onlinesim.ru/docs/api/ru/proxy/changeIp)] [[docs en](https://onlinesim.ru/docs/api/en/proxy/changeIp)]
 
 Change proxy ip
 
@@ -78,7 +78,7 @@ Change proxy ip
 
 ***
 
-## changeType [[docs ru](https://onlinesim.ru/docs/api/ru#changetype)] [[docs en](https://onlinesim.ru/docs/api/en#changetype)]
+## changeType [[docs ru](https://onlinesim.ru/docs/api/ru/proxy/changeType)] [[docs en](https://onlinesim.ru/docs/api/en/proxy/changeType)]
 
 Change proxy type
 
@@ -88,7 +88,7 @@ Change proxy type
 
 ***
 
-## setComment [[docs ru](https://onlinesim.ru/docs/api/ru#setcomment)] [[docs en](https://onlinesim.ru/docs/api/en#setcomment)]
+## setComment [[docs ru](https://onlinesim.ru/docs/api/ru/proxy/setComment)] [[docs en](https://onlinesim.ru/docs/api/en/proxy/setComment)]
 
 Add comment to proxy
 
