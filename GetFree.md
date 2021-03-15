@@ -31,13 +31,13 @@ def main():
 main()
 ```
 
-## countries [[docs ru](https://onlinesim.ru/docs/api/ru#getfreecountrylist)] [[docs en](https://onlinesim.ru/docs/api/en#getfreecountrylist)]
+## countries [[docs ru](https://onlinesim.ru/docs/api/ru/free/getFreeCountryList)] [[docs en](https://onlinesim.ru/docs/api/en/free/getFreeCountryList)]
 
 Get country list
 
 ***
 
-## numbers [[docs ru](https://onlinesim.ru/docs/api/ru#getfreephonelist)] [[docs en](https://onlinesim.ru/docs/api/en#getfreephonelist)]
+## numbers [[docs ru](https://onlinesim.ru/docs/api/ru/free/getFreePhoneList)] [[docs en](https://onlinesim.ru/docs/api/en/free/getFreePhoneList)]
 
 Get numbers list
 
@@ -47,7 +47,7 @@ Get numbers list
 
 ***
 
-## messages [[docs ru](https://onlinesim.ru/docs/api/ru#getfreephonelist)] [[docs en](https://onlinesim.ru/docs/api/en#getfreephonelist)]
+## messages [[docs ru](https://onlinesim.ru/docs/api/ru/free/getFreeMessageList)] [[docs en](https://onlinesim.ru/docs/api/en/free/getFreeMessageList)]
 
 Get messages
 
