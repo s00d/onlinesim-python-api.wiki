@@ -39,19 +39,19 @@ def main():
 main()
 ```
 
-## get [[docs ru](https://onlinesim.ru/docs/api/ru#getnum)] [[docs en](https://onlinesim.ru/docs/api/en#getnum)]
+## get [[docs ru](https://onlinesim.ru/docs/api/ru/sms/getNum)] [[docs en](https://onlinesim.ru/docs/api/en/sms/getNum)]
 
 Get new number for service
 
 | Params   | Default | Description |
 |:--------:|:-------:| :----------:|
-| $service | no | https://onlinesim.ru/docs/api/ru#getnum |
+| $service | no | https://onlinesim.ru/docs/api/ru/sms/getNumbersStats |
 | $country | 7  | country |
 | $reject  | no | exclusion list |
 
 ***
 
-## price [[docs ru](https://onlinesim.ru/docs/api/ru#getprice)] [[docs en](https://onlinesim.ru/docs/api/en#getprice)]
+## price [[docs ru](https://onlinesim.ru/docs/api/ru/sms/getNum)] [[docs en](https://onlinesim.ru/docs/api/en/sms/getNum)]
 
 Get service price
 
@@ -63,7 +63,7 @@ Get service price
 
 ***
 
-## state [[docs ru](https://onlinesim.ru/docs/api/ru#getstate)] [[docs en](https://onlinesim.ru/docs/api/en#getstate)]
+## state [[docs ru](https://onlinesim.ru/docs/api/ru/sms/getState)] [[docs en](https://onlinesim.ru/docs/api/en/sms/getState)]
 
 Get list number for service
 
@@ -76,7 +76,7 @@ Get list number for service
 
 ***
 
-## stateOne [[docs ru](https://onlinesim.ru/docs/api/ru#getstate)] [[docs en](https://onlinesim.ru/docs/api/en#getstate)]
+## stateOne [[docs ru](https://onlinesim.ru/docs/api/ru/sms/getState)] [[docs en](https://onlinesim.ru/docs/api/en/sms/getState)]
 
 Get selected number for service
 
@@ -89,7 +89,7 @@ Get selected number for service
 
 ***
 
-## next [[docs ru](https://onlinesim.ru/docs/api/ru#setoperationrevise)] [[docs en](https://onlinesim.ru/docs/api/en#setoperationrevise)]
+## next [[docs ru](https://onlinesim.ru/docs/api/ru/sms/setOperationRevise)] [[docs en](https://onlinesim.ru/docs/api/ru/sms/setOperationRevise)]
 
 select next message
 
@@ -99,7 +99,7 @@ select next message
 
 ***
 
-## close [[docs ru](https://onlinesim.ru/docs/api/ru#setoperationok)] [[docs en](https://onlinesim.ru/docs/api/en#setoperationok)]
+## close [[docs ru](https://onlinesim.ru/docs/api/ru/sms/setOperationOk)] [[docs en](https://onlinesim.ru/docs/api/en/sms/setOperationOk)]
 
 Close selected number for service
 
@@ -109,6 +109,6 @@ Close selected number for service
 
 ***
 
-## tariffs [[docs ru](https://onlinesim.ru/docs/api/ru#getnumbersstats)] [[docs en](https://onlinesim.ru/docs/api/en#getnumbersstats)]
+## tariffs [[docs ru](https://onlinesim.ru/docs/api/ru/sms/getNumbersStats)] [[docs en](https://onlinesim.ru/docs/api/en/sms/getNumbersStats)]
 
 List tariffs for number for service
