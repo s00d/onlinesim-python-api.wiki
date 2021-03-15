@@ -20,7 +20,7 @@ def main():
 main()
 ```
 
-## balance  [[docs ru](https://onlinesim.ru/docs/api/ru#getbalance)] [[docs en](https://onlinesim.ru/docs/api/en#getbalance)]
+## balance  [[docs ru](https://onlinesim.ru/docs/api/ru/getBalance)] [[docs en](https://onlinesim.ru/docs/api/en/getBalance)]
 
 Get user balance and income
 
