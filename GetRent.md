@@ -35,7 +35,7 @@ def main():
 main()
 ```
 
-## get [[docs ru](https://onlinesim.ru/docs/api/ru#getrentnum)] [[docs en](https://onlinesim.ru/docs/api/en#getrentnum)]
+## get [[docs ru](https://onlinesim.ru/docs/api/ru/rent/getRentNum)] [[docs en](https://onlinesim.ru/docs/api/]/rent/getRentNum)]
 
 Get new rent number
 
@@ -47,13 +47,13 @@ Get new rent number
 
 ***
 
-## state [[docs ru](https://onlinesim.ru/docs/api/ru#getrentstate)] [[docs en](https://onlinesim.ru/docs/api/en#getrentstate)]
+## state [[docs ru](https://onlinesim.ru/docs/api/ru/rent/getRentState] [[docs en](https://onlinesim.ru/docs/api/en/rent/getRentState)]
 
 Get numbers list
 
 ***
 
-## stateOne [[docs ru](https://onlinesim.ru/docs/api/ru#getrentstate)] [[docs en](https://onlinesim.ru/docs/api/en#getrentstate)]
+## stateOne [[docs ru](https://onlinesim.ru/docs/api/ru/rent/getRentState)] [[docs en](https://onlinesim.ru/docs/api/ru/rent/getRentState)]
 
 Get selected number
 
@@ -63,7 +63,7 @@ Get selected number
 
 ***
 
-## extend [[docs ru](https://onlinesim.ru/docs/api/ru#extendrentstate)] [[docs en](https://onlinesim.ru/docs/api/en#extendrentstate)]
+## extend [[docs ru](https://onlinesim.ru/docs/api/ru/rent/extendRentState)] [[docs en](https://onlinesim.ru/docs/api/en/rent/extendRentState)]
 
 Extend user number
 
@@ -74,23 +74,13 @@ Extend user number
 
 ***
 
-## portReload [[docs ru](https://onlinesim.ru/docs/api/ru#portreload)] [[docs en](https://onlinesim.ru/docs/api/en#portreload)]
-
-Reload selected port
-
-| Params | Default | Description |
-|:-------------:|:-------------:| :-------------:|
-| $tzid   | no            | operation tzid |
-
-***
-
-## tariffs [[docs ru](https://onlinesim.ru/docs/api/ru#tariffsrent)] [[docs en](https://onlinesim.ru/docs/api/en#tariffsrent)]
+## tariffs [[docs ru](https://onlinesim.ru/docs/api/ru/rent/tariffsRent)] [[docs en](https://onlinesim.ru/docs/api/en/rent/tariffsRent)]
 
 Rent tariffs
 
 ***
 
-## close [[docs ru](https://onlinesim.ru/docs/api/ru#closerentnum)] [[docs en](https://onlinesim.ru/docs/api/en#closerentnum)]
+## close [[docs ru](https://onlinesim.ru/docs/api/ru/rent/closeRentNum)] [[docs en](https://onlinesim.ru/docs/api/en/rent/closeRentNum)]
 
 Close selected number
 
