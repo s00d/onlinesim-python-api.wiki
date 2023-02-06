@@ -5,25 +5,28 @@
 ![Diagram](https://raw.githubusercontent.com/s00d/onlinesim-php-api/master/Diagrams/GetProxy.png "Workflow Diagram")
 
 ```python
-from onlinesimru import Driver
-driver = Driver('YOUR_TOKEN').proxy()
+from onlinesimru import UserService
+
+client = UserService('YOUR_TOKEN')
+proxy = client.proxy()
 ```
 
 # Example
 
 ```python
-from onlinesimru import Driver
+from onlinesimru import UserService
 
 
 def main():
-    driver = Driver('YOUR_TOKEN').proxy()
-    get = driver.get()
+    client = UserService('YOUR_TOKEN')
+    proxy = client.proxy()
+    get = proxy.get()
     print(get)
 
-    state = driver.state()
+    state = proxy.state()
     print(state)
     # or 
-    state = driver.stateOne(tzid)
+    state = proxy.stateOne(tzid)
     print(state)
 
 main()
