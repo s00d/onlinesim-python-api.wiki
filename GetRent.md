@@ -5,37 +5,41 @@
 ![Diagram](https://raw.githubusercontent.com/s00d/onlinesim-php-api/master/Diagrams/GetRent.png "Workflow Diagram")
 
 ```python
-from onlinesimru import Driver
-driver = Driver('YOUR_TOKEN').rent()
+from onlinesimru import UserService
+
+client = UserService('YOUR_TOKEN')
+rent = client.rent()
 ```
 
 # Example
 
 ```python
-from onlinesimru import Driver
+from onlinesimru import UserService
 
 
 def main():
-    driver = Driver('YOUR_TOKEN').rent()
-    tariffs = driver.tariffs()
+    client = UserService('YOUR_TOKEN')
+    rent = client.rent()
+
+    tariffs = rent.get_tariffs()
     print(tariffs)
 
-    get = driver.get()
+    get = rent_new_number()
     print(get)
 
-    state = driver.state()
+    state = rent.get_numbers()
     print(state)
     # or 
-    state = driver.stateOne(tzid)
+    state = rent.get_number(tzid)
     print(state)
     ...
-    close = driver.close(tzid)
+    close = rent.revoke_number(tzid)
     close(state)
 
 main()
 ```
 
-## get [[docs ru](https://onlinesim.ru/docs/api/ru/rent/getRentNum)] [[docs en](https://onlinesim.ru/docs/api/]/rent/getRentNum)]
+## rent_new_number [[docs ru](https://onlinesim.ru/docs/api/ru/rent/getRentNum)] [[docs en](https://onlinesim.ru/docs/api/]/rent/getRentNum)]
 
 Get new rent number
 
@@ -47,13 +51,13 @@ Get new rent number
 
 ***
 
-## state [[docs ru](https://onlinesim.ru/docs/api/ru/rent/getRentState] [[docs en](https://onlinesim.ru/docs/api/en/rent/getRentState)]
+## get_numbers [[docs ru](https://onlinesim.ru/docs/api/ru/rent/getRentState] [[docs en](https://onlinesim.ru/docs/api/en/rent/getRentState)]
 
 Get numbers list
 
 ***
 
-## stateOne [[docs ru](https://onlinesim.ru/docs/api/ru/rent/getRentState)] [[docs en](https://onlinesim.ru/docs/api/ru/rent/getRentState)]
+## get_number [[docs ru](https://onlinesim.ru/docs/api/ru/rent/getRentState)] [[docs en](https://onlinesim.ru/docs/api/ru/rent/getRentState)]
 
 Get selected number
 
@@ -63,7 +67,7 @@ Get selected number
 
 ***
 
-## extend [[docs ru](https://onlinesim.ru/docs/api/ru/rent/extendRentState)] [[docs en](https://onlinesim.ru/docs/api/en/rent/extendRentState)]
+## extend_number_rental [[docs ru](https://onlinesim.ru/docs/api/ru/rent/extendRentState)] [[docs en](https://onlinesim.ru/docs/api/en/rent/extendRentState)]
 
 Extend user number
 
@@ -74,13 +78,13 @@ Extend user number
 
 ***
 
-## tariffs [[docs ru](https://onlinesim.ru/docs/api/ru/rent/tariffsRent)] [[docs en](https://onlinesim.ru/docs/api/en/rent/tariffsRent)]
+## rent_new_number [[docs ru](https://onlinesim.ru/docs/api/ru/rent/tariffsRent)] [[docs en](https://onlinesim.ru/docs/api/en/rent/tariffsRent)]
 
 Rent tariffs
 
 ***
 
-## close [[docs ru](https://onlinesim.ru/docs/api/ru/rent/closeRentNum)] [[docs en](https://onlinesim.ru/docs/api/en/rent/closeRentNum)]
+## revoke_number [[docs ru](https://onlinesim.ru/docs/api/ru/rent/closeRentNum)] [[docs en](https://onlinesim.ru/docs/api/en/rent/closeRentNum)]
 
 Close selected number
 
