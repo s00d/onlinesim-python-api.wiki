@@ -3,19 +3,21 @@
 # Methods
 
 ```python
-from onlinesimru import Driver
-driver = Driver('YOUR_TOKEN').user()
+from onlinesimru import UserService
+
+client = UserService('YOUR_TOKEN')
+user = client.user()
 ```
 
 # Example
 
 ```python
-from onlinesimru import Driver
+from onlinesimru import UserService
 
 def main():
-    driver = Driver('YOUR_TOKEN').user()
-    balance = driver.balance()
-    print(balance)
+    client = UserService('YOUR_TOKEN')
+    user = client.user()
+    print(user)
 
 main()
 ```
