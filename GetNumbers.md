@@ -8,7 +8,7 @@
 from onlinesimru import UserService
 
 client = UserService('YOUR_TOKEN')
-user = client.numbers()
+numbers = client.numbers()
 ```
 
 # Example
