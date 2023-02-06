@@ -7,25 +7,28 @@
 # Methods
 
 ```python
-from onlinesimru import Driver
-driver = Driver('YOUR_TOKEN').user()
+from onlinesimru import UserService
+
+client = UserService('YOUR_TOKEN')
+user = client.user()
 ```
 
 # Example
 
 ```python
-from onlinesimru import Driver
+from onlinesimru import UserService
 
 
 def main():
-    driver = Driver('YOUR_TOKEN').user()
-    countries = driver.countries()
+    client = UserService('YOUR_TOKEN')
+    free = client.free()
+    countries = free.countries()
     print(countries)
 
-    numbers = driver.numbers(countries[0]['country'])
+    numbers = free.numbers(countries[0]['country'])
     print(numbers)
 
-    messages = driver.messages(numbers[0]['number'])
+    messages = free.messages(numbers[0]['number'])
     print(messages)
 
 main()
