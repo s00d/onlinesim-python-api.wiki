@@ -5,36 +5,39 @@
 ![Diagram](https://raw.githubusercontent.com/s00d/onlinesim-php-api/master/Diagrams/GetNumber.png "Workflow Diagram")
 
 ```python
-from onlinesimru import Driver
-driver = Driver('YOUR_TOKEN').numbers()
+from onlinesimru import UserService
+
+client = UserService('YOUR_TOKEN')
+user = client.numbers()
 ```
 
 # Example
 
 ```python
-from onlinesimru import Driver
+from onlinesimru import UserService
 
 
 def main():
-    driver = Driver('YOUR_TOKEN').numbers()
-    tariffs = driver.tariffs()
+    client = UserService('YOUR_TOKEN')
+    numbers = client.numbers()
+    tariffs = numbers.tariffs()
     print(tariffs)
 
-    get = driver.get('3223')
+    get = numbers.get('3223')
     print(get)
 
-    state = driver.state()
+    state = numbers.state()
     print(state)
     # or
-    state = driver.stateOne(tzid)
+    state = numbers.stateOne(tzid)
     print(state)
 
     # next message
-    state = driver.next(tzid)
+    state = numbers.next(tzid)
     ...
-    state = driver.state(tzid)
+    state = numbers.state(tzid)
 
-    state = driver.close(tzid)
+    state = numbers.close(tzid)
 
 main()
 ```
